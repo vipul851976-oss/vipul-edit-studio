@@ -3,7 +3,10 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-change-this-before-deployment"
 DEBUG = True
-ALLOWED_HOSTS = ["vipul-edit-studio-3.onrender.com"]
+ALLOWED_HOSTS = [
+    "vipul-edit-studio-3.onrender.com",
+    "vipul-edit-studio-4.onrender.com",
+]
 
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
