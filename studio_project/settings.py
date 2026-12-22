@@ -11,7 +11,7 @@ SECRET_KEY = os.environ.get(
 
 DEBUG = os.environ.get("DEBUG", "False") == "True"
 
-ALLOWED_HOSTS = [
+ALLOWED_HOSTS = ["vipul-edit-studio-1.onrender.com",
     "vipul-edit-studio-3.onrender.com",
     "vipul-edit-studio-4.onrender.com",
 ]
